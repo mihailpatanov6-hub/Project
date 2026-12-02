@@ -15,7 +15,13 @@
     {
         "Entry"
         {
-        "MsmKey" = "8:_3BD64E5920B1440A8429A34D364255A6"
+        "MsmKey" = "8:_1BC22EDBA4F5410F8916666B584BFA9D"
+        "OwnerKey" = "8:_UNDEFINED"
+        "MsmSig" = "8:_UNDEFINED"
+        }
+        "Entry"
+        {
+        "MsmKey" = "8:_26F5ED977CF840D0ADEC372699980E76"
         "OwnerKey" = "8:_UNDEFINED"
         "MsmSig" = "8:_UNDEFINED"
         }
@@ -43,6 +49,22 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+                "Items"
+                {
+                    "{EDC2488A-8267-493A-A98E-7D9C3B36CDF3}:.NETFramework,Version=v4.7.2"
+                    {
+                    "Name" = "8:Microsoft .NET Framework 4.7.2 (x86 and x64)"
+                    "ProductCode" = "8:.NETFramework,Version=v4.7.2"
+                    }
+                }
+            }
         }
         "Release"
         {
@@ -59,6 +81,14 @@
         "PrivateKeyFile" = "8:"
         "TimeStampServer" = "8:"
         "InstallerBootstrapper" = "3:2"
+            "BootstrapperCfg:{63ACBE69-63AA-4F98-B2B6-99F9E24495F2}"
+            {
+            "Enabled" = "11:TRUE"
+            "PromptEnabled" = "11:TRUE"
+            "PrerequisitesLocation" = "2:1"
+            "Url" = "8:"
+            "ComponentsUrl" = "8:"
+            }
         }
     }
     "Deployable"
@@ -90,12 +120,32 @@
         }
         "File"
         {
-            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_3BD64E5920B1440A8429A34D364255A6"
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_1BC22EDBA4F5410F8916666B584BFA9D"
             {
-            "SourcePath" = "8:..\\..\\..\\..\\Downloads\\Icon App.ico"
-            "TargetName" = "8:Icon App.ico"
+            "SourcePath" = "8:TutorAppIcon.ico"
+            "TargetName" = "8:TutorAppIcon.ico"
             "Tag" = "8:"
             "Folder" = "8:_55DF5ABA46424A519DA162927046D2AB"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Vital" = "11:TRUE"
+            "ReadOnly" = "11:FALSE"
+            "Hidden" = "11:FALSE"
+            "System" = "11:FALSE"
+            "Permanent" = "11:FALSE"
+            "SharedLegacy" = "11:FALSE"
+            "PackageAs" = "3:1"
+            "Register" = "3:1"
+            "Exclude" = "11:FALSE"
+            "IsDependency" = "11:FALSE"
+            "IsolateTo" = "8:"
+            }
+            "{1FB2D0AE-D3B9-43D4-B9DD-F88EC61E35DE}:_26F5ED977CF840D0ADEC372699980E76"
+            {
+            "SourcePath" = "8:..\\Проект\\tutor_app.db"
+            "TargetName" = "8:tutor_app.db"
+            "Tag" = "8:"
+            "Folder" = "8:_11A5D7CC175A43A3BBE2BFD57DF4B35E"
             "Condition" = "8:"
             "Transitive" = "11:FALSE"
             "Vital" = "11:TRUE"
@@ -116,9 +166,21 @@
         }
         "Folder"
         {
+            "{994432C3-9487-495D-8656-3E829A8DBDDE}:_11A5D7CC175A43A3BBE2BFD57DF4B35E"
+            {
+            "DefaultLocation" = "8:[PersonalFolder]TutorApp"
+            "Name" = "8:TutorAppData"
+            "AlwaysCreate" = "11:FALSE"
+            "Condition" = "8:"
+            "Transitive" = "11:FALSE"
+            "Property" = "8:NEWPROPERTY1"
+                "Folders"
+                {
+                }
+            }
             "{3C67513D-01DD-4637-8A68-80971EB9504F}:_55DF5ABA46424A519DA162927046D2AB"
             {
-            "DefaultLocation" = "8:[DesktopFolder]TutorApp"
+            "DefaultLocation" = "8:[ProgramFilesFolder]TutorApp"
             "Name" = "8:#1925"
             "AlwaysCreate" = "11:FALSE"
             "Condition" = "8:"
@@ -178,19 +240,19 @@
         "Name" = "8:Microsoft Visual Studio"
         "ProductName" = "8:TutorApp"
         "ProductCode" = "8:{E74216C3-7F44-4B74-9D5A-713F2838291A}"
-        "PackageCode" = "8:{E3E7967E-5C8E-4F48-8595-B5369F9B530A}"
+        "PackageCode" = "8:{BE93C6B5-6BB6-48FC-97D4-CA637E6C32C3}"
         "UpgradeCode" = "8:{CB1E0315-B912-40C9-ABC4-455B17A9E35B}"
         "AspNetVersion" = "8:2.0.50727.0"
         "RestartWWWService" = "11:FALSE"
-        "RemovePreviousVersions" = "11:FALSE"
+        "RemovePreviousVersions" = "11:TRUE"
         "DetectNewerInstalledVersion" = "11:TRUE"
         "InstallAllUsers" = "11:FALSE"
         "ProductVersion" = "8:1.0.0"
         "Manufacturer" = "8:Default Company Name"
         "ARPHELPTELEPHONE" = "8:"
         "ARPHELPLINK" = "8:"
-        "Title" = "8:TutorApp"
-        "Subject" = "8:"
+        "Title" = "8:Установщик TutorApp"
+        "Subject" = "8:Приложение для учёта репетиторских занятий"
         "ARPCONTACT" = "8:Default Company Name"
         "Keywords" = "8:"
         "ARPCOMMENTS" = "8:"
@@ -309,7 +371,7 @@
             "Target" = "8:_9CE40D86051E4D09B86CFBC51CC9C328"
             "Folder" = "8:_54507886B6744D598474B6F16AA6D3AE"
             "WorkingFolder" = "8:_55DF5ABA46424A519DA162927046D2AB"
-            "Icon" = "8:_3BD64E5920B1440A8429A34D364255A6"
+            "Icon" = "8:_1BC22EDBA4F5410F8916666B584BFA9D"
             "Feature" = "8:"
             }
             "{970C0BB2-C7D0-45D7-ABFA-7EC378858BC0}:_4803C7B490BA4721B1718FD0AC9B0B75"
@@ -323,7 +385,7 @@
             "Target" = "8:_9CE40D86051E4D09B86CFBC51CC9C328"
             "Folder" = "8:_7361951EA3104122BA50838D53D06B76"
             "WorkingFolder" = "8:_55DF5ABA46424A519DA162927046D2AB"
-            "Icon" = "8:_3BD64E5920B1440A8429A34D364255A6"
+            "Icon" = "8:_1BC22EDBA4F5410F8916666B584BFA9D"
             "Feature" = "8:"
             }
         }

@@ -9,16 +9,40 @@ namespace Проект.Data
         private readonly string _connectionString;
         public DatabaseHelper()
         {
-            // Путь к БД в папке с программой (не в bin/Debug)
-            string appPath = AppDomain.CurrentDomain.BaseDirectory;
-            _connectionString = $"Data Source={appPath}tutor_app.db";
+            // Путь к БД в папке "Мои документы\TutorApp"
+            string dbPath = GetDatabasePath();
+            _connectionString = $"Data Source={dbPath}";
         }
 
         public SqliteConnection GetConnection()
         {
             return new SqliteConnection(_connectionString);
         }
+        private string GetDatabasePath()
+        {
+            string dataFolder = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments),
+                "TutorApp"
+            );
 
+            if (!Directory.Exists(dataFolder))
+                Directory.CreateDirectory(dataFolder);
+
+            string newPath = Path.Combine(dataFolder, "tutor_app.db");
+
+            // Перенос старой БД из папки с exe
+            string oldPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "tutor_app.db");
+            if (!File.Exists(newPath) && File.Exists(oldPath))
+            {
+                try
+                {
+                    File.Copy(oldPath, newPath);
+                }
+                catch { /* игнорируем ошибку */ }
+            }
+
+            return newPath;
+        }
         public void InitializeDatabase()
         {
             using var connection = GetConnection();
