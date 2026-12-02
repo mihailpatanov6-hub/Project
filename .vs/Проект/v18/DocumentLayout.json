@@ -19,10 +19,6 @@
       "RelativeMoniker": "D:0:0:{61442606-9781-4BE3-96E3-7F03C3EF6E87}|\u041F\u0440\u043E\u0435\u043A\u0442\\\u041F\u0440\u043E\u0435\u043A\u0442.csproj|solutionrelative:\u043F\u0440\u043E\u0435\u043A\u0442\\main_page.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{61442606-9781-4BE3-96E3-7F03C3EF6E87}|\u041F\u0440\u043E\u0435\u043A\u0442\\\u041F\u0440\u043E\u0435\u043A\u0442.csproj|c:\\users\\ardor gaming neo\\source\\repos\\project\\\u043F\u0440\u043E\u0435\u043A\u0442\\\u043F\u0440\u043E\u0435\u043A\u0442.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{61442606-9781-4BE3-96E3-7F03C3EF6E87}|\u041F\u0440\u043E\u0435\u043A\u0442\\\u041F\u0440\u043E\u0435\u043A\u0442.csproj|solutionrelative:\u043F\u0440\u043E\u0435\u043A\u0442\\\u043F\u0440\u043E\u0435\u043A\u0442.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{61442606-9781-4BE3-96E3-7F03C3EF6E87}|\u041F\u0440\u043E\u0435\u043A\u0442\\\u041F\u0440\u043E\u0435\u043A\u0442.csproj|c:\\users\\ardor gaming neo\\source\\repos\\project\\\u043F\u0440\u043E\u0435\u043A\u0442\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{61442606-9781-4BE3-96E3-7F03C3EF6E87}|\u041F\u0440\u043E\u0435\u043A\u0442\\\u041F\u0440\u043E\u0435\u043A\u0442.csproj|solutionrelative:\u043F\u0440\u043E\u0435\u043A\u0442\\data\\databasehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -181,19 +177,6 @@
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "\u041F\u0440\u043E\u0435\u043A\u0442.csproj",
-              "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\\u041F\u0440\u043E\u0435\u043A\u0442.csproj",
-              "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\\u041F\u0440\u043E\u0435\u043A\u0442.csproj",
-              "ToolTip": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\\u041F\u0440\u043E\u0435\u043A\u0442.csproj",
-              "RelativeToolTip": "\u041F\u0440\u043E\u0435\u043A\u0442\\\u041F\u0440\u043E\u0435\u043A\u0442.csproj",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-10-13T11:14:33.593Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
               "Title": "DatabaseHelper.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\Data\\DatabaseHelper.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\Data\\DatabaseHelper.cs",
@@ -206,7 +189,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 5,
               "Title": "GuideForm.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\GuideForm.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\GuideForm.cs",
@@ -219,7 +202,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 6,
               "Title": "GuideForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\GuideForm.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\GuideForm.cs",
@@ -231,7 +214,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 9,
               "Title": "Schedule_page.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\Schedule_page.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\Schedule_page.cs",
@@ -244,7 +227,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 10,
               "Title": "Schedule_page.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\Schedule_page.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\Schedule_page.cs",
@@ -256,7 +239,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 7,
               "Title": "Summary_page.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\Summary_page.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\Summary_page.cs",
@@ -269,7 +252,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 8,
               "Title": "Summary_page.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\Summary_page.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\Summary_page.cs",
@@ -281,7 +264,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 12,
               "Title": "FuzzySearch.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\Data\\FuzzySearch.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\Data\\FuzzySearch.cs",
@@ -293,7 +276,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 15,
               "Title": "StudentEditForm.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\StudentEditForm.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\StudentEditForm.cs",
@@ -306,7 +289,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 16,
               "Title": "StudentEditForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\StudentEditForm.Designer.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\StudentEditForm.Designer.cs",
@@ -319,7 +302,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 18,
               "Title": "LessonEditForm.Designer.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\LessonEditForm.Designer.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\LessonEditForm.Designer.cs",
@@ -332,7 +315,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 11,
               "Title": "LessonEditForm.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\LessonEditForm.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\LessonEditForm.cs",
@@ -345,7 +328,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 17,
               "Title": "LessonEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\LessonEditForm.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\LessonEditForm.cs",
@@ -357,7 +340,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 21,
+              "DocumentIndex": 20,
               "Title": "StudentCardForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\StudentCardForm.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\StudentCardForm.cs",
@@ -368,7 +351,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 13,
               "Title": "Students_page.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\Students_page.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\Students_page.cs",
@@ -381,7 +364,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 22,
+              "DocumentIndex": 21,
               "Title": "Students_page.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\Students_page.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\Students_page.cs",
@@ -393,7 +376,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 14,
               "Title": "StudentEditForm.cs [\u041A\u043E\u043D\u0441\u0442\u0440\u0443\u043A\u0442\u043E\u0440]",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\StudentEditForm.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\StudentEditForm.cs",
@@ -405,7 +388,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
+              "DocumentIndex": 19,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\ARDOR GAMING Neo\\source\\repos\\Project\\\u041F\u0440\u043E\u0435\u043A\u0442\\Program.cs",
               "RelativeDocumentMoniker": "\u041F\u0440\u043E\u0435\u043A\u0442\\Program.cs",
